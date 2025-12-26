@@ -1,0 +1,103 @@
+/* Page background */
+.edit-profile-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ecfeff, #f0fdf4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.edit-profile-card {
+  background: #ffffff;
+  padding: 30px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.edit-profile-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #065f46;
+}
+
+/* Labels */
+.edit-profile-card label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #374151;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* Inputs */
+.edit-profile-card input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.edit-profile-card input:focus {
+  outline: none;
+  border-color: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+}
+
+/* Error message */
+.profile-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 15px;
+}
+
+/* Buttons container */
+.profile-btns {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Save button */
+.btn-save {
+  flex: 1;
+  background: #22c55e;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-save:hover {
+  background: #16a34a;
+}
+
+/* Back button */
+.btn-back {
+  flex: 1;
+  background: transparent;
+  border: 1px solid #22c55e;
+  color: #22c55e;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-back:hover {
+  background: #22c55e;
+  color: #ffffff;
+}
